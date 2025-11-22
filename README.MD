@@ -1,7 +1,4 @@
-Here is your updated **beautiful initial README** with the title **Python-Testing**.
-If you'd like it styled even more (badges, colors, emojis, sections), just say the word!
 
----
 
 # 🐍 Python-Testing
 
